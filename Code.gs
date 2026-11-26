@@ -38,7 +38,7 @@ const CONFIG = {
     'Verificazione periodica',
     'Assistenza / guasto',
     'Aggiornamento software',
-    'Formazione cliente',
+    'Rinnovo canone assistenza',
   ],
 
   // Quanti giorni mostrare nella scheda "Prossimi"
